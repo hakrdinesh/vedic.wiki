@@ -1,4 +1,4 @@
-#vedic
+# vedic
 
 1. https://vedabase.io/en/library/letters/?year=1947
 1. https://vedabase.io/en/library/letters/?year=1948

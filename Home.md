@@ -1,0 +1,33 @@
+Welcome to the vedic wiki!
+
+1. https://vedabase.io/en/library/letters/?year=1947
+1. https://vedabase.io/en/library/letters/?year=1948
+1. https://vedabase.io/en/library/letters/?year=1949
+1. https://vedabase.io/en/library/letters/?year=1950
+1. https://vedabase.io/en/library/letters/?year=1951
+1. https://vedabase.io/en/library/letters/?year=1952
+1. https://vedabase.io/en/library/letters/?year=1953
+1. https://vedabase.io/en/library/letters/?year=1954
+1. https://vedabase.io/en/library/letters/?year=1955
+1. https://vedabase.io/en/library/letters/?year=1956
+1. https://vedabase.io/en/library/letters/?year=1957
+1. https://vedabase.io/en/library/letters/?year=1958
+1. https://vedabase.io/en/library/letters/?year=1959
+1. https://vedabase.io/en/library/letters/?year=1960
+1. https://vedabase.io/en/library/letters/?year=1961
+1. https://vedabase.io/en/library/letters/?year=1962
+1. https://vedabase.io/en/library/letters/?year=1963
+1. https://vedabase.io/en/library/letters/?year=1964
+1. https://vedabase.io/en/library/letters/?year=1965
+1. https://vedabase.io/en/library/letters/?year=1966
+1. https://vedabase.io/en/library/letters/?year=1967
+1. https://vedabase.io/en/library/letters/?year=1968
+1. https://vedabase.io/en/library/letters/?year=1969
+1. https://vedabase.io/en/library/letters/?year=1970
+1. https://vedabase.io/en/library/letters/?year=1971
+1. https://vedabase.io/en/library/letters/?year=1972
+1. https://vedabase.io/en/library/letters/?year=1973
+1. https://vedabase.io/en/library/letters/?year=1974
+1. https://vedabase.io/en/library/letters/?year=1975
+1. https://vedabase.io/en/library/letters/?year=1976
+1. https://vedabase.io/en/library/letters/?year=1977

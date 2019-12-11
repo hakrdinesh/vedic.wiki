@@ -1,7 +1,6 @@
 # vedic
 
-1. https://vedabase.io/en/library/letters/?year=1947
-1. https://vedabase.io/en/library/letters/?year=1948
+1. DONE https://vedabase.io/en/library/letters/?year=1947
 1. https://vedabase.io/en/library/letters/?year=1949
 1. https://vedabase.io/en/library/letters/?year=1950
 1. https://vedabase.io/en/library/letters/?year=1951

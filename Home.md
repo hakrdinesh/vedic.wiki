@@ -5,7 +5,7 @@
 1. DONE https://vedabase.io/en/library/letters/?year=1950
 1. DONE https://vedabase.io/en/library/letters/?year=1951
 1. DONE https://vedabase.io/en/library/letters/?year=1952
-1. https://vedabase.io/en/library/letters/?year=1953
+1. DONE https://vedabase.io/en/library/letters/?year=1953
 1. https://vedabase.io/en/library/letters/?year=1954
 1. https://vedabase.io/en/library/letters/?year=1955
 1. https://vedabase.io/en/library/letters/?year=1956
